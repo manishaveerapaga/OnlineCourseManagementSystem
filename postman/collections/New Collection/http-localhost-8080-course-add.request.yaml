@@ -1,0 +1,23 @@
+$kind: http-request
+name: http://localhost:8080/course/add
+description: ""
+url: http://localhost:8080/assignments/upload
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"title\":\"Java Assignment\",\r
+
+    \  \"description\":\"Complete OOP Concepts\",\r
+
+    \  \"subject\":\"Java\",\r
+
+    \  \"dueDate\":\"2026-07-30\",\r
+
+    \  \"fileName\":\"assignment1.pdf\",\r
+
+    \  \"filePath\":\"C:/Assignments/assignment1.pdf\"\r
+
+    }"
+order: 1784462742881
